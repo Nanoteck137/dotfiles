@@ -163,6 +163,12 @@ in {
   # USB Auto-Mounting (used for prusa-slicer)
   services.udisks2.enable = true;
 
+  # 3D Printing
+  services.octoprint = {
+    enable = true;
+    openFirewall = true;
+  };
+
   # services.flatpak.enable = true;
 
   services.sunshine = {
