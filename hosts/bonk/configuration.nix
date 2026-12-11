@@ -105,6 +105,9 @@ in {
 
       filezilla
 
+      # Dev
+      sqlitebrowser
+
       # CAD / 3D Printing
       freecad
       kicad
@@ -195,6 +198,16 @@ in {
 
   fileSystems."/mnt/media" = {
       device = "//10.28.28.7/media";
+      fsType = "cifs";
+      options = let
+        automount_opts = "x-systemd.automount,noauto,x-systemd.idle-timeout=60,x-systemd.device-timeout=5s,x-systemd.mount-timeout=5s";
+        user = "uid=1000,gid=100";
+
+      in ["${automount_opts},${user},credentials=/etc/nixos/smb-secrets"];
+  };
+
+  fileSystems."/mnt/media-dl" = {
+      device = "//10.28.28.7/mediadl";
       fsType = "cifs";
       options = let
         automount_opts = "x-systemd.automount,noauto,x-systemd.idle-timeout=60,x-systemd.device-timeout=5s,x-systemd.mount-timeout=5s";

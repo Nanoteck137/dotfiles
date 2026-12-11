@@ -48,6 +48,7 @@ in {
         settings.main = {
           modules-left = [
             "hyprland/workspaces"
+            "hyprland/submap"
           ];
 
           modules-center = [];
@@ -64,9 +65,14 @@ in {
           "hyprland/workspaces" = {
             on-scroll-up = "hyprctl dispatch workspace e+1";
             on-scroll-down = "hyprctl dispatch workspace e-1";
-            all-outputs = true;
+            all-outputs = false;
             show-special = true;
             on-click = "activate";
+          };
+
+          "hyprland/workspaces" = {
+            format = "{}";
+            tooltip = false;
           };
 
           # "tray" = {
