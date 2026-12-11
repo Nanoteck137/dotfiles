@@ -32,6 +32,8 @@
     watchbook.url = "github:nanoteck137/watchbook";
     storebook.url = "github:nanoteck137/storebook";
     customcaddy.url = "github:nanoteck137/customcaddy";
+
+    refinery.url = "github:nanoteck137/refinery/new";
   };
 
   outputs = { self, nixpkgs, nix-darwin, stylix, home-manager, ... }@inputs: 
@@ -87,6 +89,8 @@
           modules = [ 
             "${nixpkgs}/nixos/modules/virtualisation/proxmox-lxc.nix"
 
+            home-manager.nixosModules.home-manager
+
             { 
               proxmoxLXC.enable = true;
               proxmoxLXC.manageNetwork = true;
@@ -124,6 +128,10 @@
 
         plxc = buildPlxc {
           name = "plxc";
+        };
+
+        refinery = buildPlxc {
+          name = "refinery";
         };
 
         cortex = buildPlxc {
