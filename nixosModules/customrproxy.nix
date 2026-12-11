@@ -42,6 +42,7 @@ in {
       forgejoAddress = "10.28.28.54:3000";
 
       watchbookAddress = "10.28.28.212:3001";
+      refineryAddress = "10.28.28.207:3000";
 
       jellyfinPs5Address = "10.28.28.212:8099";
     in {
@@ -292,6 +293,18 @@ in {
 
           handle {
             reverse_proxy ${watchbookAddress}
+          }
+        '';
+      };
+
+      virtualHosts."refinery.nanoteck137.net" = {
+        extraConfig = ''
+          tls {
+            dns cloudflare {env.CF_TOKEN}
+          }
+
+          handle {
+            reverse_proxy ${refineryAddress}
           }
         '';
       };
