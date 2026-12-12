@@ -1553,11 +1553,11 @@
         "versionctl": "versionctl_3"
       },
       "locked": {
-        "lastModified": 1797006501,
-        "narHash": "sha256-sZTuNC2UpyZYUW8WoUsObvmgDjLNzV3S7Wijc9ZMKMc=",
+        "lastModified": 1797049699,
+        "narHash": "sha256-mg8KDPcZ/q2Iv595IxxPaIixOzcco5WP1jLig0arbTQ=",
         "owner": "nanoteck137",
         "repo": "refinery",
-        "rev": "97326bb0c2a7c56b7975e11c0b076913d276ed6d",
+        "rev": "80bb0f4fc42ad8ff0087b979bbabed2177c75965",
         "type": "github"
       },
       "original": {
