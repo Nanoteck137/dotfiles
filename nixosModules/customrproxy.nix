@@ -16,9 +16,6 @@ in {
       dwebbleAddress = "127.0.0.1:7550";
       dwebbleWebAddress = "127.0.0.1:7551";
 
-      # watchbookAddress = "127.0.0.1:5424";
-      # watchbookWebAddress = "127.0.0.1:5425";
-
       storebookAddress = "127.0.0.1:5285";
       storebookWebAddress = "127.0.0.1:5286";
 
@@ -41,6 +38,7 @@ in {
 
       forgejoAddress = "10.28.28.54:3000";
 
+      tunebookAddress = "10.28.28.212:3000";
       watchbookAddress = "10.28.28.212:3001";
       refineryAddress = "10.28.28.207:3000";
       drydockAddress = "10.28.28.212:4583";
@@ -89,26 +87,6 @@ in {
           }
         '';
       };
-
-      # virtualHosts."watchbook.nanoteck137.net" = {
-      #   extraConfig = ''
-      #     tls {
-      #       dns cloudflare {env.CF_TOKEN}
-      #     }
-      #
-      #     handle /api/* {
-      #       reverse_proxy ${watchbookAddress}
-      #     }
-      #
-      #     handle /files/* {
-      #       reverse_proxy ${watchbookAddress}
-      #     }
-      #
-      #     handle {
-      #       reverse_proxy ${watchbookWebAddress}
-      #     }
-      #   '';
-      # };
 
       virtualHosts."storebook.nanoteck137.net" = {
         extraConfig = ''
@@ -282,6 +260,18 @@ in {
 
           handle {
             reverse_proxy ${forgejoAddress}
+          }
+        '';
+      };
+
+      virtualHosts."tunebook.nanoteck137.net" = {
+        extraConfig = ''
+          tls {
+            dns cloudflare {env.CF_TOKEN}
+          }
+
+          handle {
+            reverse_proxy ${tunebookAddress}
           }
         '';
       };
