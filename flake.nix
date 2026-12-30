@@ -114,6 +114,11 @@
           hw = "amd";
         };
 
+        lappy = buildSystem {
+          name = "lappy";
+          hw = "amd";
+        };
+
         decky = buildSystem {
           name = "decky";
           hw = "amd";

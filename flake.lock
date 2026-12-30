@@ -777,11 +777,11 @@
         "versionctl": "versionctl_2"
       },
       "locked": {
-        "lastModified": 1793225317,
-        "narHash": "sha256-U99D5XzFhtrMICsvRi5nAe2emr/kXCMwZSGmV9/iHrw=",
+        "lastModified": 1797523585,
+        "narHash": "sha256-pkOPIXVRkmJemoiyjajjxNpbW0moirfamtqkHTWpmNc=",
         "owner": "nanoteck137",
         "repo": "forge",
-        "rev": "6b3518b6250d9cf9d088a26d06623e07a7e9f3c9",
+        "rev": "a8513e3b2801c89f9ffe1a8e6e852025d72acdab",
         "type": "github"
       },
       "original": {
