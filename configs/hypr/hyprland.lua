@@ -23,13 +23,13 @@ hl.monitor({
   scale    = "auto",
 })
 
--- hl.monitor({
---   output    = "eDP-1",
---   mode      = "preferred",
---   position  = "auto",
---   scale     = "auto",
---   -- transform = 3
--- })
+hl.monitor({
+  output    = "eDP-1",
+  mode      = "preferred",
+  position  = "auto",
+  scale     = "auto",
+  transform = 2
+})
 
 ---------------------
 ---- MY PROGRAMS ----
