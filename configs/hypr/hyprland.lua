@@ -27,8 +27,8 @@ hl.monitor({
   output    = "eDP-1",
   mode      = "preferred",
   position  = "auto",
-  scale     = "1",
-  transform = 3
+  scale     = "auto",
+  -- transform = 3
 })
 
 ---------------------
